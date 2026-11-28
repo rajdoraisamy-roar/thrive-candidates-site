@@ -217,5 +217,5 @@ p { margin: 0 0 16px; }
 @media (max-width: 420px) {
   .brand-suffix { display: none; }
   .nav-cta { padding: 9px 12px; font-size: 13px; }
-  .head-inner { height: 60px; }
+  .head-inner { height: auto; }
 }
