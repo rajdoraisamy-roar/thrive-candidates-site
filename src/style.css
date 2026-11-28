@@ -197,7 +197,15 @@ p { margin: 0 0 16px; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
-  .nav { display: none; }
+  /* keep navigation reachable on phones: a scrollable row under the brand */
+  .head-inner { flex-wrap: wrap; height: auto; padding: 10px 0 0; row-gap: 8px; }
+  .nav {
+    order: 3; width: 100%; gap: 18px; overflow-x: auto;
+    padding: 2px 0 10px; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { font-size: 14px; white-space: nowrap; }
   .grid-3 { grid-template-columns: 1fr; }
   .split { grid-template-columns: 1fr; gap: 44px; }
   .dims { grid-template-columns: 1fr; }
