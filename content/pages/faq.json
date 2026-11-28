@@ -1,0 +1,57 @@
+{
+  "title": "Questions — Thrive 360 Candidates",
+  "description": "Straight answers about the Thrive 360 program: cost, time, pay, degrees, and what happens if you don't get in.",
+  "hero": {
+    "eyebrow": "Questions",
+    "heading": "Straight answers.",
+    "lede": "If your question isn't here, put it in the application form and we'll answer it before you commit to anything."
+  },
+  "questions": [
+    {
+      "q": "Do I need a degree?",
+      "a": "No. Most of our placements don't require one. What we're assessing is how you handle real work, not what you studied."
+    },
+    {
+      "q": "Do I need experience?",
+      "a": "No — that's the whole point. The program exists because entry-level jobs now demand experience you can only get by having the job."
+    },
+    {
+      "q": "Does it cost me anything?",
+      "a": "No. The employer pays for the placement and the documentation. There's no application fee, no enrolment fee, and we don't take a cut of your wages."
+    },
+    {
+      "q": "Is it paid?",
+      "a": "It depends on the placement. Some are paid, some are stipended, some are unpaid with a strong training component. We tell you exactly which before you accept — never after."
+    },
+    {
+      "q": "How much time does it take?",
+      "a": "Most placements run 20–40 hours a week for ninety days. We confirm the exact commitment with you before you start."
+    },
+    {
+      "q": "What happens if I don't get in?",
+      "a": "We tell you why, and what would make a stronger application. We don't ghost people, and we don't send a generic rejection."
+    },
+    {
+      "q": "Will you find me a job at the end?",
+      "a": "No, and we won't pretend otherwise. What you get is a record that travels — it works with employers we've never met, not just the ones we know."
+    },
+    {
+      "q": "Who owns the record?",
+      "a": "You do. You decide who sees it. It doesn't expire and we don't sell access to it."
+    },
+    {
+      "q": "What if my mentor and I don't get on?",
+      "a": "Tell us early. We'll fix it — a different mentor, a different placement, or a straight answer about why it isn't working. What we won't do is leave you stuck for ninety days."
+    },
+    {
+      "q": "Where do you operate?",
+      "a": "Sarasota and Venice, Florida, for now. The first cohort is local because the mentors have to be in the room with you."
+    }
+  ],
+  "final": {
+    "heading": "Still deciding?",
+    "body": "Put your question in the form. We'll answer it before you commit to anything.",
+    "cta_label": "Ask and apply",
+    "cta_href": "apply/"
+  }
+}

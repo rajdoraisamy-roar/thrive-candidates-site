@@ -1,0 +1,57 @@
+{
+  "title": "The program — Thrive 360 Candidates",
+  "description": "What the ninety days actually look like: the work, the mentor, the cost, and who it's for.",
+  "hero": {
+    "eyebrow": "The program",
+    "heading": "Ninety days, run properly.",
+    "lede": "Not a cohort of two hundred watching webinars. A small group of people doing real work with someone senior watching closely and writing down what they see."
+  },
+  "timeline": {
+    "eyebrow": "The ninety days",
+    "heading": "What actually happens.",
+    "phases": [
+      {
+        "when": "Weeks 1–2",
+        "title": "You learn the work",
+        "body": "You meet your mentor, get the context of the business or initiative you're joining, and take on your first small assignment. Small on purpose — we want to see how you handle something you can definitely finish."
+      },
+      {
+        "when": "Weeks 3–10",
+        "title": "The work gets harder",
+        "body": "Assignments grow. You get something with a real deadline and a real person waiting. You will get some of it wrong. That's the point — the mentor is there to catch it and show you what to do differently."
+      },
+      {
+        "when": "Weeks 11–12",
+        "title": "You review the record",
+        "body": "Your mentor walks you through everything that was written down across the seven dimensions. You get to challenge it. Then you keep it, and we show you how to use it."
+      }
+    ]
+  },
+  "costs": {
+    "eyebrow": "What it costs you",
+    "heading": "Nothing.",
+    "body": "The employer pays for the placement and the documentation. You are not charged a fee to take part, and we don't take a cut of your wages.",
+    "items": [
+      "No application fee, no enrolment fee, no hidden charge at the end.",
+      "No cut of your pay, now or later.",
+      "Your time. Most placements run 20–40 hours a week, and we tell you the exact commitment before you accept."
+    ]
+  },
+  "fit": {
+    "eyebrow": "Who it's for",
+    "heading": "Be honest with yourself here.",
+    "items": [
+      "You're roughly 18–26 and in or near Sarasota or Venice.",
+      "You don't need a degree to start. Most of our placements don't require one.",
+      "You want to be good at something real, not just credentialed.",
+      "You can take direct feedback without treating it as an insult."
+    ],
+    "note": "The last one matters more than the other three combined. If being told you're wrong makes you defensive, this program will be a bad experience for you and for your mentor."
+  },
+  "final": {
+    "heading": "Ready to find out what you can actually do?",
+    "body": "Applications for the first cohort are open. It takes about ten minutes.",
+    "cta_label": "Apply now",
+    "cta_href": "apply/"
+  }
+}

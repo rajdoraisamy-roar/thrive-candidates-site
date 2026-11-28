@@ -1,0 +1,33 @@
+{% extends "base.njk" %}
+{% block content %}
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ hero.eyebrow }}</p>
+    <h1>{{ hero.heading }}</h1>
+    <p class="lede">{{ hero.lede }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="faq">
+      {% for q in questions %}
+      <details class="faq-item">
+        <summary>{{ q.q }}</summary>
+        <p>{{ q.a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>{{ final.heading }}</h2>
+    <p>{{ final.body }}</p>
+    <a class="btn btn-primary btn-lg" href="{{ root }}{{ final.cta_href }}">{{ final.cta_label }}</a>
+  </div>
+</section>
+
+{% endblock %}

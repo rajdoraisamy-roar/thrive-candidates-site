@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="{{ root }}style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="{{ root }}">
+      <span class="brand-mark">360</span>
+      <span class="brand-name">{{ site.brand }}</span>
+      <span class="brand-suffix">{{ site.brand_suffix }}</span>
+    </a>
+    <nav class="nav">
+      {% for item in nav %}<a href="{{ root }}{{ item.href }}"{% if item.href == page.path %} class="on"{% endif %}>{{ item.label }}</a>{% endfor %}
+    </nav>
+    <a class="nav-cta" href="{{ root }}apply/">{{ site.nav_cta_label }}</a>
+  </div>
+</header>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-left">
+      <p class="foot-brand">{{ site.brand }} · {{ site.brand_suffix }}</p>
+      <p class="foot-line">{{ site.footer_line }}</p>
+    </div>
+    <div class="foot-right">
+      {% for s in social %}{% if s.url %}<a href="{{ s.url }}">{{ s.label }}</a>{% endif %}{% endfor %}
+      <a href="{{ root }}faq/">Questions</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "title": "Thrive 360 — You don't need a résumé. You need a record.",
+  "description": "Thrive 360 gives young adults real work, a mentor who has done it, and ninety days to build a record employers can actually read.",
+  "hero": {
+    "eyebrow": "Thrive 360 · for candidates",
+    "heading": "You don't need a résumé. You need a record.",
+    "lede": "Every entry-level job asks for experience you can't get without the job. So we hand you the work instead — real assignments, a deadline that moves, a person waiting on the result — and we write down how you handled it.",
+    "cta_primary_label": "Apply for the first cohort",
+    "cta_primary_href": "apply/",
+    "cta_secondary_label": "What the record is",
+    "cta_secondary_href": "record/"
+  },
+  "strip": {
+    "line": "Ninety days. Real work. Seven dimensions. A record that belongs to you."
+  },
+  "cards": {
+    "eyebrow": "What you get",
+    "heading": "Three things most young adults never get.",
+    "items": [
+      {
+        "title": "Real work, not busywork",
+        "body": "Assignments that matter to someone else. A deadline that actually moves. A person waiting on the result. That's what builds judgment — and it's the thing a course can't give you."
+      },
+      {
+        "title": "A mentor who has done it",
+        "body": "Someone who has actually done the work, sitting beside you, telling you the truth about yours. Not a coach with a framework. A practitioner with a track record."
+      },
+      {
+        "title": "A record you keep",
+        "body": "Everything you do is scored across seven dimensions and written up as you go. It's yours. You take it to every employer after us — including the ones we never introduce you to."
+      }
+    ]
+  },
+  "notfor": {
+    "eyebrow": "What this is not",
+    "heading": "Let's be clear about it.",
+    "items": [
+      "Not an internship where you fetch coffee and watch. You do the work.",
+      "Not a course. There is no certificate, no module, no quiz.",
+      "Not a job guarantee. Nobody can promise you that, and anyone who does is selling something.",
+      "Not a program that flatters you. The mentor will tell you what you got wrong."
+    ],
+    "note": "If any of those four things is what you're looking for, this will frustrate you. Better to know now."
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "heading": "Four steps, no mystery.",
+    "steps": [
+      {
+        "title": "You apply",
+        "body": "A short form. No résumé required, no cover letter, no unpaid assignment before we've even spoken."
+      },
+      {
+        "title": "We talk",
+        "body": "A conversation, not a quiz. We want to know what you've done, what you're curious about, and what you'd like to be good at."
+      },
+      {
+        "title": "We match you",
+        "body": "You go onto real work with a local employer or initiative, with a mentor assigned to you for the whole ninety days."
+      },
+      {
+        "title": "You build the record",
+        "body": "Assignments get harder. Your mentor documents how you handle each one. At the end, you own the record and we walk you through it."
+      }
+    ]
+  },
+  "final": {
+    "heading": "The first cohort is ten to fifteen people.",
+    "body": "Small on purpose. Everyone gets a mentor who knows their name. If you're in Sarasota or Venice and you're ready to do real work, apply.",
+    "cta_label": "Start your application",
+    "cta_href": "apply/"
+  }
+}

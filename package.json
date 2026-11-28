@@ -1,0 +1,9 @@
+{
+  "name": "thrive-candidates-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thrive 360 — candidate-facing site (multi-page)",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "nunjucks": "^3.2.4" }
+}

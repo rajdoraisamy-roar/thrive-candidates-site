@@ -1,0 +1,37 @@
+{
+  "site": {
+    "brand": "Thrive 360",
+    "brand_suffix": "Candidates",
+    "nav_cta_label": "Apply",
+    "footer_line": "Thrive 360 · Sarasota & Venice, Florida",
+    "form_url": "https://form.jotform.com/263217925128055"
+  },
+  "nav": [
+    {
+      "label": "The program",
+      "href": "program/"
+    },
+    {
+      "label": "The record",
+      "href": "record/"
+    },
+    {
+      "label": "Apply",
+      "href": "apply/"
+    },
+    {
+      "label": "Questions",
+      "href": "faq/"
+    }
+  ],
+  "social": [
+    {
+      "label": "Instagram",
+      "url": ""
+    },
+    {
+      "label": "LinkedIn",
+      "url": ""
+    }
+  ]
+}

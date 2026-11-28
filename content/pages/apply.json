@@ -1,0 +1,53 @@
+{
+  "title": "Apply — Thrive 360 Candidates",
+  "description": "How to apply for the first Thrive 360 cohort. Ten minutes, no résumé required.",
+  "hero": {
+    "eyebrow": "Apply",
+    "heading": "Ten minutes. No résumé.",
+    "lede": "We're not asking you to prove yourself on a form. We're asking enough to know whether a conversation is worth both our time."
+  },
+  "steps": {
+    "eyebrow": "How to apply",
+    "heading": "Four steps.",
+    "items": [
+      {
+        "title": "Fill in the form",
+        "body": "About ten minutes. Basic details, what you've done so far, and what you'd like to be good at. No résumé, no cover letter."
+      },
+      {
+        "title": "We read it",
+        "body": "A person reads every application. You'll hear back either way — we don't leave people hanging."
+      },
+      {
+        "title": "A conversation",
+        "body": "Twenty to thirty minutes, in person or by video. It's a conversation, not an interrogation. You can ask us anything too."
+      },
+      {
+        "title": "A decision",
+        "body": "If we think you're a fit for the first cohort, we match you with a placement and a mentor. If we don't, we tell you why and what would change it."
+      }
+    ]
+  },
+  "ask": {
+    "eyebrow": "What we ask for",
+    "heading": "Honestly, not much.",
+    "items": [
+      "Your name and how to reach you.",
+      "Your age band and where you live — we only place people in or near Sarasota and Venice for now.",
+      "What you've done so far: jobs, school, volunteering, something you built, something you ran. None of it has to be impressive.",
+      "One thing you'd like to be genuinely good at.",
+      "Anything you'd want your mentor to know about how you learn best."
+    ]
+  },
+  "honest": {
+    "eyebrow": "One honest thing",
+    "heading": "We can't take everyone.",
+    "body": "The first cohort is ten to fifteen people. If you're not in it, that's not a verdict on your worth — it's a capacity limit. We'll tell you what would make a stronger application next time, and we'll keep your details if you want us to."
+  },
+  "final": {
+    "heading": "Applications are open.",
+    "body": "The form takes about ten minutes. If you'd rather talk to a person first, say so in the form and we'll call you.",
+    "cta_label": "Open the application",
+    "cta_href": "https://form.jotform.com/263217925128055"
+  }
+}

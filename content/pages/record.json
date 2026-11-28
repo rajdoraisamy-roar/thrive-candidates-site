@@ -1,0 +1,61 @@
+{
+  "title": "The record — Thrive 360 Candidates",
+  "description": "Seven dimensions, scored on what you did. What's in your portfolio, who sees it, and why it beats a résumé.",
+  "hero": {
+    "eyebrow": "The record",
+    "heading": "Seven dimensions. Scored on what you did.",
+    "lede": "A résumé is a claim you make about yourself. A record is evidence of what happened. Yours gets built while you work — not written the night before you apply."
+  },
+  "dims": {
+    "eyebrow": "The seven dimensions",
+    "heading": "What gets scored.",
+    "items": [
+      {
+        "title": "Character",
+        "you": "Did you tell the truth when it was inconvenient? Did you own a mistake before someone found it?"
+      },
+      {
+        "title": "Caring",
+        "you": "How did you treat the people around you — the ones who couldn't help your career?"
+      },
+      {
+        "title": "Competence",
+        "you": "Was the work good? Did you think it through, or just get it done?"
+      },
+      {
+        "title": "Courage",
+        "you": "Did you make the hard call, or wait for someone else to make it?"
+      },
+      {
+        "title": "Humility",
+        "you": "When you were told you were wrong, what did you do next?"
+      },
+      {
+        "title": "Accountability",
+        "you": "Did you finish what you said you'd finish, without being chased?"
+      },
+      {
+        "title": "Developing others",
+        "you": "Did the people working beside you get better because you were there?"
+      }
+    ]
+  },
+  "inside": {
+    "eyebrow": "What's inside",
+    "heading": "What an employer actually reads.",
+    "items": [
+      "The brief you were given — so they can see what you were working against.",
+      "What you delivered, and when.",
+      "Your mentor's written notes on how you handled it, dimension by dimension.",
+      "What you got wrong, and what you did about it afterwards.",
+      "A short summary from your mentor, in plain language, at the end."
+    ],
+    "note": "It includes the mistakes. That's not a bug — a record with no mistakes in it reads as fake, and every employer knows it."
+  },
+  "final": {
+    "heading": "The record is yours. You keep it.",
+    "body": "You decide who sees it. It doesn't expire, and it doesn't belong to us.",
+    "cta_label": "Build yours",
+    "cta_href": "apply/"
+  }
+}

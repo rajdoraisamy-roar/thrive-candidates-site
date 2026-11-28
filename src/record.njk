@@ -1,0 +1,49 @@
+{% extends "base.njk" %}
+{% block content %}
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ hero.eyebrow }}</p>
+    <h1>{{ hero.heading }}</h1>
+    <p class="lede">{{ hero.lede }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">{{ dims.eyebrow }}</p>
+    <h2>{{ dims.heading }}</h2>
+    <div class="dims">
+      {% for d in dims.items %}
+      <div class="dim">
+        <span class="dim-num">{{ loop.index }}</span>
+        <div>
+          <h3>{{ d.title }}</h3>
+          <p>{{ d.you }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <p class="eyebrow">{{ inside.eyebrow }}</p>
+    <h2>{{ inside.heading }}</h2>
+    <ul class="plain-list">
+      {% for i in inside.items %}<li>{{ i }}</li>{% endfor %}
+    </ul>
+    <p class="after-note">{{ inside.note }}</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>{{ final.heading }}</h2>
+    <p>{{ final.body }}</p>
+    <a class="btn btn-primary btn-lg" href="{{ root }}{{ final.cta_href }}">{{ final.cta_label }}</a>
+  </div>
+</section>
+
+{% endblock %}
